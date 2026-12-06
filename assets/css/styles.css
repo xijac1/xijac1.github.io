@@ -1054,6 +1054,7 @@ footer {
 
 .scroll-bounce {
     animation: scrollBounce 2s infinite ease-in-out;
+    color: var(--text-muted, #888);
 }
 
 .scroll-indicator {
@@ -1658,4 +1659,11 @@ body.dark-theme .tech-stack li,
 body.dark-theme .leetcode-code,
 body.dark-theme .mainunit.certificate-card .divpic {
     background-color: rgba(16, 20, 30, 0.75) !important;
+}
+.scroll-bounce #scrollText,
+#scrollText {
+    font-size: 0.62rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 500;
 }
